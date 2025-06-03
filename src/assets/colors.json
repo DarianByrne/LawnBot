@@ -1,0 +1,22 @@
+{
+  "def": "#55AA55",
+  "positive": "#5555FF",
+  "negative": "#FF5555",
+  "log": "#55AA55",
+  "info": "#5555FF",
+  "warn": "#FFAA55",
+  "error": "#FF5555",
+  "cancel": "#FF5555",
+  "ping": [0, 255, 0],
+  "dev": "#88A7FF",
+  "role": "#99AAB5",
+  "red": "#FF5555",
+  "orange": "#FFAA55",
+  "yellow": "#FFFF55",
+  "green": "#55FF55",
+  "blue": "#5555FF",
+  "blue_light": "#55ffff",
+  "purple": "#AA55FF",
+  "pink": "#FF55FF",
+  "epic": "#2a2a2a"
+}

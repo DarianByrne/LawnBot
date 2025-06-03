@@ -1,0 +1,16 @@
+node_modules/
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+dist/
+logs/
+screenlog.*
+.DS_Store
+*.code-workspace
+deploy/config.yml
+deploy/.env
+package-lock.json

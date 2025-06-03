@@ -1,0 +1,83 @@
+bot:
+  defaultPrefix: "!"
+  type: development # live | staging | development
+
+# TODO actually use these
+debug:
+  commands: true
+  joins: true
+
+staff:
+  # id:
+  #   rank: EVERYONE = 0, HELPER = 65, MOD = 70, ADMIN = 80, MANAGER = 85, JUNIOR_DEVELOPER = 90, DEVELOPER = 100, FOUNDER = 101
+  100000000000000000:
+    rank: 101
+
+servers:
+  lawn:
+    id: "100000000000000000"
+    applicationCommands:
+      ping:
+        idHint: "100000000000000000"
+      getEmojiChatInput:
+        idHint: "100000000000000000"
+      getEmojiContextMenu:
+        idHint: "100000000000000000"
+      modalTest:
+        idHint: "100000000000000000"
+      changeVoiceChannel:
+        idHint: "100000000000000000"
+      help:
+        idHint: "100000000000000000"
+      botInfo:
+        idHint: "100000000000000000"
+      rockPaperScissors:
+        idHint: "100000000000000000"
+      noughtsAndCrosses:
+        idHint: "100000000000000000"
+      fourInARow:
+        idHint: "100000000000000000"
+      color:
+        idHint: "100000000000000000"
+    invite: "https://youtu.be/dQw4w9WgXcQ"
+    channels:
+      general: "100000000000000000"
+      bots: "100000000000000000"
+    roles:
+      member: "100000000000000000"
+      colorCategoryId: "100000000000000000"
+      rainbow: "100000000000000000"
+      freeGame: "100000000000000000"
+  dev:
+    id: "100000000000000000"
+    applicationCommands:
+      ping:
+        idHint: "100000000000000000"
+      getEmojiChatInput:
+        idHint: "100000000000000000"
+      getEmojiContextMenu:
+        idHint: "100000000000000000"
+      modalTest:
+        idHint: "100000000000000000"
+      changeVoiceChannel:
+        idHint: "100000000000000000"
+      help:
+        idHint: "100000000000000000"
+      reload:
+        idHint: "100000000000000000"
+      botInfo:
+        idHint: "100000000000000000"
+      rockPaperScissors:
+        idHint: "100000000000000000"
+      noughtsAndCrosses:
+        idHint: "100000000000000000"
+      fourInARow:
+        idHint: "100000000000000000"
+
+color:
+  roleName: "Color"
+
+announce:
+  restart: false
+
+disabledCommands: []
